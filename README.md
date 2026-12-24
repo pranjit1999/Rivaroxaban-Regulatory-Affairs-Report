@@ -1,12 +1,4 @@
-from pathlib import Path
-import zipfile, textwrap, os
-
-root = Path("/mnt/data/rivaroxaban-regulatory-landscape")
-(root / "docs").mkdir(parents=True, exist_ok=True)
-(root / "diagrams").mkdir(exist_ok=True)
-
-files = {
-"README.md": r"""# Regulatory Landscape Map: Rivaroxaban 10 mg Tablets
+# Regulatory Landscape Map: Rivaroxaban 10 mg Tablets
 ### UpStartInterns — Task 01 | India vs United States
 
 **Product:** Generic rivaroxaban 10 mg immediate-release tablets  
