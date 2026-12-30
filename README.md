@@ -10,10 +10,10 @@
 
 This repository addresses all required deliverables:
 
-1. **Authority, approval route and timeline** for each market — [Approval pathways](docs/approval-pathways.md)
-2. **Key regulatory differences** — [Market comparison](docs/market-comparison.md)
-3. **Main regulatory documents required** — [Document checklist](docs/required-documents.md)
-4. **Expected submission: comparison document with route diagram** — [Regulatory landscape report](docs/comparison-report.md) and [route diagram](diagrams/approval-route.mmd)
+1. **Authority, approval route and timeline for each market** – [Approval pathways](docs/approval-pathways.md)
+2. **Key regulatory differences** – [Market comparison](docs/market-comparison.md)
+3. **Main regulatory documents required** – [Document checklist](required-documents.md)
+4. **Expected submission: comparison document with route diagram** – [Regulatory landscape report](docs/comparison-report.md) and [Route diagram](diagrams/regulatory-approval-route.jpg)
 
 ## Executive summary
 
