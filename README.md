@@ -40,17 +40,23 @@ United States
 - Reference Listed Drug (RLD)
 - Bioequivalence and CMC requirements
 
-Repository Contents
 
-File| Description
-"docs/approval-pathways.md"| Regulatory approval pathways
-"docs/market-comparison.md"| India vs USA comparison
-"docs/required-documents.md"| Regulatory document checklist
-"docs/comparison-report.md"| Detailed comparative report
-"diagrams/approval-route.mmd"| Regulatory approval flowchart
-"references.md"| Regulatory references
+## Repository Contents
 
-Confirm these paths against the actual repository before committing.
+### Documentation
+
+- **Approval Pathways:** [View Document](docs/approval-pathways.md) — Regulatory approval pathways for India and the USA.
+- **Market Comparison:** [View Document](docs/market-comparison.md) — Comparative regulatory requirements.
+- **Required Documents:** [View Document](docs/required-documents.md) — Regulatory documentation checklist.
+- **Comparison Report:** [View Document](docs/comparison-report.md) — Detailed comparative regulatory analysis.
+
+### Diagram
+
+- **Approval Route:** [View Flowchart](diagrams/approval-route.mmd) — Regulatory approval flowchart.
+
+### References
+
+- **Regulatory References:** [View References](references.md) — Official regulatory sources and guidelines.
 
 Key Deliverables
 
