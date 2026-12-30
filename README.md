@@ -29,20 +29,21 @@ This comparison assumes a manufacturer intends to develop and market a **generic
 
 The project does not assert that a specific rivaroxaban 10 mg product has already received approval in either market. It is a model pathway for a proposed generic application. Patent/exclusivity status, Orange Book reference product selection, product-specific bioequivalence recommendations and any market-specific restrictions must be checked at the time of filing.
 
-## Repository structure
+## Repository Structure
 
-```text
-rivaroxaban-regulatory-landscape/
+Rivaroxaban-Regulatory-Affairs-Report/
+│
 ├── README.md
+├── references.md
+├── required-documents.md
+│
 ├── docs/
 │   ├── approval-pathways.md
 │   ├── market-comparison.md
-│   ├── required-documents.md
 │   └── comparison-report.md
-├── diagrams/
-│   └── approval-route.mmd
-└── references/
-    └── sources.md
+│
+└── diagrams/
+    └── regulatory-approval-route.jpg
 ```
 
 ## How to view the route diagram
