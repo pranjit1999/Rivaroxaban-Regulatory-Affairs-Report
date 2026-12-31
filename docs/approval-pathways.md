@@ -75,55 +75,6 @@ Under GDUFA III, the standard review goal for an original ANDA is generally 10 m
 | Form 24 and Form 25 | ANDA submission |
 | Central permission may be required for applicable new drugs | Generic approval through ANDA |
 | No universal routine state licensing timeline | Generally 10-month standard original ANDA review goal |
-
----
----
-
-## 4. Regulatory Approval Flowchart
-
-The following flowchart illustrates the regulatory approval pathways for generic Rivaroxaban 10 mg tablets in India and the United States.
-
-
-```mermaid
-flowchart TD
-    A["Generic Rivaroxaban 10 mg Tablets"]
-    A --> B{"Select Regulatory Market"}
-
-    B --> C["India"]
-    B --> D["United States"]
-
-    subgraph INDIA["INDIA - CDSCO / State Licensing Authority"]
-        C --> E["Confirm Product Classification"]
-        E --> F{"Central Permission Required?"}
-
-        F -->|No - Conventional Generic| G["Prepare Quality and Manufacturing Documents"]
-        G --> H["Submit Form 24 to State Licensing Authority"]
-        H --> I["Application Review and Facility Inspection, if applicable"]
-        I --> J["Manufacturing Licence - Form 25"]
-
-        F -->|Yes| K["Submit Form CT-21 to CDSCO"]
-        K --> L["CDSCO Evaluation"]
-        L --> M["Permission in Form CT-23 or CT-22, as applicable"]
-        M --> N["Complete Applicable State Manufacturing Licence Process"]
-    end
-
-    subgraph USA["UNITED STATES - US FDA"]
-        D --> O["Identify Reference Listed Drug (RLD)"]
-        O --> P["Develop Generic Formulation"]
-        P --> Q["Prepare CMC Documentation"]
-        Q --> R["Conduct Required Bioequivalence Studies"]
-        R --> S["Prepare eCTD Submission"]
-        S --> T["Submit ANDA under Section 505(j)"]
-        T --> U["FDA Review and Facility Inspection, if applicable"]
-        U --> V{"Deficiencies or Information Requests?"}
-        V -->|Yes| W["Respond to FDA"]
-        W --> U
-        V -->|No| X["ANDA Approval"]
-    end
-```
-
-
-
 ---
 
 **Important:** The exact regulatory classification and applicable bioequivalence requirements for rivaroxaban must be confirmed before an actual regulatory submission.
