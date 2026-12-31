@@ -45,7 +45,7 @@ United States
 
 ### Documentation
 
-- **Approval Route:** [View Flowchart](diagrams/regulatory-approval-route.jpg) — Regulatory approval flowchart.
+- **Approval Pathways:** [View Document](docs/approval-pathways.md) – Regulatory approval pathways for India and the USA.
 - **Market Comparison:** [View Document](docs/market-comparison.md) — Comparative regulatory requirements.
 - **Required Documents:** [View Document](required-documents.md) — Regulatory documentation checklist.
 - **Comparison Report:** [View Document](docs/comparison-report.md) — Detailed comparative regulatory analysis.
