@@ -52,7 +52,7 @@ United States
 
 ### Diagram
 
-- **Approval Route:** [View Flowchart](diagrams/approval-route.mmd) — Regulatory approval flowchart.
+- **Approval Route:** [View Diagram](diagrams/regulatory-approval-route.jpg) — Regulatory approval diagram.
 
 ### References
 
