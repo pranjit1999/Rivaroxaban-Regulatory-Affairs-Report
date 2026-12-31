@@ -83,10 +83,10 @@ Under GDUFA III, the standard review goal for an original ANDA is generally 10 m
 
 The following flowchart illustrates the regulatory approval pathways for generic Rivaroxaban 10 mg tablets in India and the United States.
 
+
+```mermaid
 flowchart TD
-
     A["Generic Rivaroxaban 10 mg Tablets"]
-
     A --> B{"Select Regulatory Market"}
 
     B --> C["India"]
@@ -120,6 +120,9 @@ flowchart TD
         W --> U
         V -->|No| X["ANDA Approval"]
     end
+```
+
+
 
 ---
 
